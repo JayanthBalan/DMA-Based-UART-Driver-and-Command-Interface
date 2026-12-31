@@ -1,7 +1,10 @@
 {
 	"InstallScripts" : 
 	[
-		"D:/_Programming/Firmware/Project-Blackthorn/build/Debug/cmake_install.cmake"
+		"D:/_Programming/Firmware/Project-Blackthorn/build/Debug/cmake_install.cmake",
+		"D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/systick-ops-dd/cmake_install.cmake",
+		"D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/uart-sm-ops-dd/cmake_install.cmake",
+		"D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/dma-ops-dd/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

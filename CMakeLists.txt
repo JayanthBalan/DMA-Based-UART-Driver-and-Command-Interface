@@ -38,10 +38,20 @@ target_include_directories(${PROJECT_NAME} PRIVATE
   # User defined include directories
 )
 
+add_subdirectory(lib/systick-ops-dd)
+add_subdirectory(lib/uart-sm-ops-dd)
+add_subdirectory(lib/dma-ops-dd)
+
+set(PROJECT_INC_DIR "${CMAKE_CURRENT_SOURCE_DIR}/Inc")
+target_include_directories(systick-ops PRIVATE ${PROJECT_INC_DIR})
+target_include_directories(serial-pc-ops PRIVATE ${PROJECT_INC_DIR})
+target_include_directories(dma-ops PRIVATE ${PROJECT_INC_DIR})
+
 # Compiler options
-target_compile_options(${PROJECT_NAME} PRIVATE
-  # User defined compiler options
-)
+target_compile_options(systick-ops PRIVATE -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb)
+target_compile_options(serial-pc-ops PRIVATE -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb)
+target_compile_options(dma-ops PRIVATE -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb)
+
 
 # Add additional defined symbols
 target_compile_definitions(${PROJECT_NAME} PRIVATE
@@ -61,4 +71,7 @@ target_link_directories(${PROJECT_NAME} PRIVATE
 # Add additional linker libraries
 target_link_libraries(${PROJECT_NAME} PRIVATE
   # Add additional linker libraries here
+  systick-ops
+  serial-pc-ops
+  dma-ops
 )

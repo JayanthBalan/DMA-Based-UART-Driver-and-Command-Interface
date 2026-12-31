@@ -1,3 +1,12 @@
 D:/_Programming/Firmware/Project-Blackthorn/build/Debug/CMakeFiles/Project-Blackthorn.dir
 D:/_Programming/Firmware/Project-Blackthorn/build/Debug/CMakeFiles/edit_cache.dir
 D:/_Programming/Firmware/Project-Blackthorn/build/Debug/CMakeFiles/rebuild_cache.dir
+D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/systick-ops-dd/CMakeFiles/systick-ops.dir
+D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/systick-ops-dd/CMakeFiles/edit_cache.dir
+D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/systick-ops-dd/CMakeFiles/rebuild_cache.dir
+D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/uart-sm-ops-dd/CMakeFiles/serial-pc-ops.dir
+D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/uart-sm-ops-dd/CMakeFiles/edit_cache.dir
+D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/uart-sm-ops-dd/CMakeFiles/rebuild_cache.dir
+D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/dma-ops-dd/CMakeFiles/dma-ops.dir
+D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/dma-ops-dd/CMakeFiles/edit_cache.dir
+D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/dma-ops-dd/CMakeFiles/rebuild_cache.dir
