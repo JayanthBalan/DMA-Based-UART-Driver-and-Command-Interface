@@ -1,25 +1,25 @@
 [
 {
   "directory": "D:/_Programming/Firmware/Project-Blackthorn/build/Debug",
-  "command": "C:\\Users\\jayan\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\15.3.1+st.1\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DRTE_DEVICE_STARTUP_STM32F4XX -ID:/_Programming/Firmware/Project-Blackthorn/Inc -ID:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/uart-sm-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/dma-ops-dd -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -O0 -g3 -ggdb -o CMakeFiles\\Project-Blackthorn.dir\\Src\\syscall.c.obj -c D:\\_Programming\\Firmware\\Project-Blackthorn\\Src\\syscall.c",
+  "command": "C:\\Users\\jayan\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\15.3.1+st.1\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DRTE_DEVICE_STARTUP_STM32F4XX -ID:/_Programming/Firmware/Project-Blackthorn/Inc -ID:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/profiler-ops -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -O0 -g3 -ggdb -o CMakeFiles\\Project-Blackthorn.dir\\Src\\syscall.c.obj -c D:\\_Programming\\Firmware\\Project-Blackthorn\\Src\\syscall.c",
   "file": "D:/_Programming/Firmware/Project-Blackthorn/Src/syscall.c",
   "output": "D:/_Programming/Firmware/Project-Blackthorn/build/Debug/CMakeFiles/Project-Blackthorn.dir/Src/syscall.c.obj"
 },
 {
   "directory": "D:/_Programming/Firmware/Project-Blackthorn/build/Debug",
-  "command": "C:\\Users\\jayan\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\15.3.1+st.1\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DRTE_DEVICE_STARTUP_STM32F4XX -ID:/_Programming/Firmware/Project-Blackthorn/Inc -ID:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/uart-sm-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/dma-ops-dd -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -O0 -g3 -ggdb -o CMakeFiles\\Project-Blackthorn.dir\\Src\\sysmem.c.obj -c D:\\_Programming\\Firmware\\Project-Blackthorn\\Src\\sysmem.c",
+  "command": "C:\\Users\\jayan\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\15.3.1+st.1\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DRTE_DEVICE_STARTUP_STM32F4XX -ID:/_Programming/Firmware/Project-Blackthorn/Inc -ID:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/profiler-ops -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -O0 -g3 -ggdb -o CMakeFiles\\Project-Blackthorn.dir\\Src\\sysmem.c.obj -c D:\\_Programming\\Firmware\\Project-Blackthorn\\Src\\sysmem.c",
   "file": "D:/_Programming/Firmware/Project-Blackthorn/Src/sysmem.c",
   "output": "D:/_Programming/Firmware/Project-Blackthorn/build/Debug/CMakeFiles/Project-Blackthorn.dir/Src/sysmem.c.obj"
 },
 {
   "directory": "D:/_Programming/Firmware/Project-Blackthorn/build/Debug",
-  "command": "C:\\Users\\jayan\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\15.3.1+st.1\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DRTE_DEVICE_STARTUP_STM32F4XX -ID:/_Programming/Firmware/Project-Blackthorn/Inc -ID:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/uart-sm-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/dma-ops-dd -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -O0 -g3 -ggdb -o CMakeFiles\\Project-Blackthorn.dir\\Src\\main.c.obj -c D:\\_Programming\\Firmware\\Project-Blackthorn\\Src\\main.c",
+  "command": "C:\\Users\\jayan\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\15.3.1+st.1\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DRTE_DEVICE_STARTUP_STM32F4XX -ID:/_Programming/Firmware/Project-Blackthorn/Inc -ID:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/profiler-ops -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -O0 -g3 -ggdb -o CMakeFiles\\Project-Blackthorn.dir\\Src\\main.c.obj -c D:\\_Programming\\Firmware\\Project-Blackthorn\\Src\\main.c",
   "file": "D:/_Programming/Firmware/Project-Blackthorn/Src/main.c",
   "output": "D:/_Programming/Firmware/Project-Blackthorn/build/Debug/CMakeFiles/Project-Blackthorn.dir/Src/main.c.obj"
 },
 {
   "directory": "D:/_Programming/Firmware/Project-Blackthorn/build/Debug",
-  "command": "C:\\Users\\jayan\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\15.3.1+st.1\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DRTE_DEVICE_STARTUP_STM32F4XX -ID:/_Programming/Firmware/Project-Blackthorn/Inc -ID:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/uart-sm-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/dma-ops-dd -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -O0 -g3 -ggdb -x assembler-with-cpp -MMD -MP -o CMakeFiles\\Project-Blackthorn.dir\\Src\\startup_stm32f401xx.S.obj -c D:\\_Programming\\Firmware\\Project-Blackthorn\\Src\\startup_stm32f401xx.S",
+  "command": "C:\\Users\\jayan\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\15.3.1+st.1\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DRTE_DEVICE_STARTUP_STM32F4XX -ID:/_Programming/Firmware/Project-Blackthorn/Inc -ID:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/profiler-ops -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -O0 -g3 -ggdb -x assembler-with-cpp -MMD -MP -o CMakeFiles\\Project-Blackthorn.dir\\Src\\startup_stm32f401xx.S.obj -c D:\\_Programming\\Firmware\\Project-Blackthorn\\Src\\startup_stm32f401xx.S",
   "file": "D:/_Programming/Firmware/Project-Blackthorn/Src/startup_stm32f401xx.S",
   "output": "D:/_Programming/Firmware/Project-Blackthorn/build/Debug/CMakeFiles/Project-Blackthorn.dir/Src/startup_stm32f401xx.S.obj"
 },
@@ -37,8 +37,14 @@
 },
 {
   "directory": "D:/_Programming/Firmware/Project-Blackthorn/build/Debug",
-  "command": "C:\\Users\\jayan\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\15.3.1+st.1\\bin\\arm-none-eabi-gcc.exe -ID:/_Programming/Firmware/Project-Blackthorn/lib/dma-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/Inc -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o lib\\dma-ops-dd\\CMakeFiles\\dma-ops.dir\\dma-ops.c.obj -c D:\\_Programming\\Firmware\\Project-Blackthorn\\lib\\dma-ops-dd\\dma-ops.c",
-  "file": "D:/_Programming/Firmware/Project-Blackthorn/lib/dma-ops-dd/dma-ops.c",
-  "output": "D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/dma-ops-dd/CMakeFiles/dma-ops.dir/dma-ops.c.obj"
+  "command": "C:\\Users\\jayan\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\15.3.1+st.1\\bin\\arm-none-eabi-gcc.exe -ID:/_Programming/Firmware/Project-Blackthorn/lib/dma-uart2-sm-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/Inc -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o lib\\dma-uart2-sm-ops-dd\\CMakeFiles\\dma-uart2-sm-ops.dir\\dma-uart2-sm-ops.c.obj -c D:\\_Programming\\Firmware\\Project-Blackthorn\\lib\\dma-uart2-sm-ops-dd\\dma-uart2-sm-ops.c",
+  "file": "D:/_Programming/Firmware/Project-Blackthorn/lib/dma-uart2-sm-ops-dd/dma-uart2-sm-ops.c",
+  "output": "D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/dma-uart2-sm-ops-dd/CMakeFiles/dma-uart2-sm-ops.dir/dma-uart2-sm-ops.c.obj"
+},
+{
+  "directory": "D:/_Programming/Firmware/Project-Blackthorn/build/Debug",
+  "command": "C:\\Users\\jayan\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\15.3.1+st.1\\bin\\arm-none-eabi-gcc.exe -DFTAF_STAT_MAX_CNT=32 -ID:/_Programming/Firmware/Project-Blackthorn/lib/profiler-ops -ID:/_Programming/Firmware/Project-Blackthorn/Inc -ID:/_Programming/Firmware/Project-Blackthorn/lib/uart-sm-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/dma-uart2-sm-ops-dd -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o lib\\profiler-ops\\CMakeFiles\\profiler-ops.dir\\profiler-ops.c.obj -c D:\\_Programming\\Firmware\\Project-Blackthorn\\lib\\profiler-ops\\profiler-ops.c",
+  "file": "D:/_Programming/Firmware/Project-Blackthorn/lib/profiler-ops/profiler-ops.c",
+  "output": "D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/profiler-ops/CMakeFiles/profiler-ops.dir/profiler-ops.c.obj"
 }
 ]

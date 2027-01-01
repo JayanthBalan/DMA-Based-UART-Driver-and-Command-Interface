@@ -13,7 +13,7 @@
 	"installers" : [],
 	"paths" : 
 	{
-		"build" : "lib/dma-ops-dd",
-		"source" : "lib/dma-ops-dd"
+		"build" : "lib/profiler-ops",
+		"source" : "lib/profiler-ops"
 	}
 }

@@ -895,7 +895,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "4"
+			"value" : "5"
 		},
 		{
 			"name" : "CMAKE_OBJDUMP",
@@ -1280,6 +1280,18 @@
 			],
 			"type" : "INTERNAL",
 			"value" : "ON"
+		},
+		{
+			"name" : "FTAF_STAT_MAX_CNT",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Maximum profiler entries"
+				}
+			],
+			"type" : "STRING",
+			"value" : "32"
 		},
 		{
 			"name" : "Project-Blackthorn_BINARY_DIR",

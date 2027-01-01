@@ -49,7 +49,12 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/dma-ops-dd/cmake_install.cmake")
+  include("D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/dma-uart2-sm-ops-dd/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
+  include("D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/profiler-ops/cmake_install.cmake")
 endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT

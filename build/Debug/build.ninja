@@ -47,14 +47,14 @@ cmake_ninja_workdir = D$:/_Programming/Firmware/Project-Blackthorn/build/Debug/
 #############################################
 # Order-only phony target for Project-Blackthorn
 
-build cmake_object_order_depends_target_Project-Blackthorn: phony || cmake_object_order_depends_target_dma-ops cmake_object_order_depends_target_serial-pc-ops cmake_object_order_depends_target_systick-ops
+build cmake_object_order_depends_target_Project-Blackthorn: phony || cmake_object_order_depends_target_dma-uart2-sm-ops cmake_object_order_depends_target_profiler-ops cmake_object_order_depends_target_serial-pc-ops cmake_object_order_depends_target_systick-ops
 
 build CMakeFiles/Project-Blackthorn.dir/Src/syscall.c.obj: C_COMPILER__Project-Blackthorn_unscanned_Debug D$:/_Programming/Firmware/Project-Blackthorn/Src/syscall.c || cmake_object_order_depends_target_Project-Blackthorn
   CONFIG = Debug
   DEFINES = -DDEBUG -DRTE_DEVICE_STARTUP_STM32F4XX
   DEP_FILE = CMakeFiles\Project-Blackthorn.dir\Src\syscall.c.obj.d
   FLAGS = -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -O0 -g3 -ggdb
-  INCLUDES = -ID:/_Programming/Firmware/Project-Blackthorn/Inc -ID:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/uart-sm-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/dma-ops-dd
+  INCLUDES = -ID:/_Programming/Firmware/Project-Blackthorn/Inc -ID:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/profiler-ops
   OBJECT_DIR = CMakeFiles\Project-Blackthorn.dir
   OBJECT_FILE_DIR = CMakeFiles\Project-Blackthorn.dir\Src
   TARGET_SUPPORT_DIR = CMakeFiles\Project-Blackthorn.dir
@@ -64,7 +64,7 @@ build CMakeFiles/Project-Blackthorn.dir/Src/sysmem.c.obj: C_COMPILER__Project-Bl
   DEFINES = -DDEBUG -DRTE_DEVICE_STARTUP_STM32F4XX
   DEP_FILE = CMakeFiles\Project-Blackthorn.dir\Src\sysmem.c.obj.d
   FLAGS = -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -O0 -g3 -ggdb
-  INCLUDES = -ID:/_Programming/Firmware/Project-Blackthorn/Inc -ID:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/uart-sm-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/dma-ops-dd
+  INCLUDES = -ID:/_Programming/Firmware/Project-Blackthorn/Inc -ID:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/profiler-ops
   OBJECT_DIR = CMakeFiles\Project-Blackthorn.dir
   OBJECT_FILE_DIR = CMakeFiles\Project-Blackthorn.dir\Src
   TARGET_SUPPORT_DIR = CMakeFiles\Project-Blackthorn.dir
@@ -74,7 +74,7 @@ build CMakeFiles/Project-Blackthorn.dir/Src/main.c.obj: C_COMPILER__Project-Blac
   DEFINES = -DDEBUG -DRTE_DEVICE_STARTUP_STM32F4XX
   DEP_FILE = CMakeFiles\Project-Blackthorn.dir\Src\main.c.obj.d
   FLAGS = -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -O0 -g3 -ggdb
-  INCLUDES = -ID:/_Programming/Firmware/Project-Blackthorn/Inc -ID:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/uart-sm-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/dma-ops-dd
+  INCLUDES = -ID:/_Programming/Firmware/Project-Blackthorn/Inc -ID:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/profiler-ops
   OBJECT_DIR = CMakeFiles\Project-Blackthorn.dir
   OBJECT_FILE_DIR = CMakeFiles\Project-Blackthorn.dir\Src
   TARGET_SUPPORT_DIR = CMakeFiles\Project-Blackthorn.dir
@@ -84,7 +84,7 @@ build CMakeFiles/Project-Blackthorn.dir/Src/startup_stm32f401xx.S.obj: ASM_COMPI
   DEFINES = -DDEBUG -DRTE_DEVICE_STARTUP_STM32F4XX
   DEP_FILE = CMakeFiles\Project-Blackthorn.dir\Src\startup_stm32f401xx.S.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -O0 -g3 -ggdb -x assembler-with-cpp -MMD -MP
-  INCLUDES = -ID:/_Programming/Firmware/Project-Blackthorn/Inc -ID:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/uart-sm-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/dma-ops-dd
+  INCLUDES = -ID:/_Programming/Firmware/Project-Blackthorn/Inc -ID:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/profiler-ops
   OBJECT_DIR = CMakeFiles\Project-Blackthorn.dir
   OBJECT_FILE_DIR = CMakeFiles\Project-Blackthorn.dir\Src
   TARGET_SUPPORT_DIR = CMakeFiles\Project-Blackthorn.dir
@@ -97,11 +97,11 @@ build CMakeFiles/Project-Blackthorn.dir/Src/startup_stm32f401xx.S.obj: ASM_COMPI
 #############################################
 # Link the executable Project-Blackthorn.elf
 
-build Project-Blackthorn.elf: C_EXECUTABLE_LINKER__Project-Blackthorn_Debug CMakeFiles/Project-Blackthorn.dir/Src/syscall.c.obj CMakeFiles/Project-Blackthorn.dir/Src/sysmem.c.obj CMakeFiles/Project-Blackthorn.dir/Src/main.c.obj CMakeFiles/Project-Blackthorn.dir/Src/startup_stm32f401xx.S.obj | lib/systick-ops-dd/libsystick-ops.a lib/uart-sm-ops-dd/libserial-pc-ops.a lib/dma-ops-dd/libdma-ops.a stm32f401xe_flash.ld || lib/dma-ops-dd/libdma-ops.a lib/systick-ops-dd/libsystick-ops.a lib/uart-sm-ops-dd/libserial-pc-ops.a
+build Project-Blackthorn.elf: C_EXECUTABLE_LINKER__Project-Blackthorn_Debug CMakeFiles/Project-Blackthorn.dir/Src/syscall.c.obj CMakeFiles/Project-Blackthorn.dir/Src/sysmem.c.obj CMakeFiles/Project-Blackthorn.dir/Src/main.c.obj CMakeFiles/Project-Blackthorn.dir/Src/startup_stm32f401xx.S.obj | lib/systick-ops-dd/libsystick-ops.a lib/profiler-ops/libprofiler-ops.a lib/uart-sm-ops-dd/libserial-pc-ops.a lib/dma-uart2-sm-ops-dd/libdma-uart2-sm-ops.a stm32f401xe_flash.ld || lib/dma-uart2-sm-ops-dd/libdma-uart2-sm-ops.a lib/profiler-ops/libprofiler-ops.a lib/systick-ops-dd/libsystick-ops.a lib/uart-sm-ops-dd/libserial-pc-ops.a
   CONFIG = Debug
   FLAGS = -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment
   LINK_FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -TD:/_Programming/Firmware/Project-Blackthorn/build/Debug/stm32f401xe_flash.ld -Wl,-Map=D:/_Programming/Firmware/Project-Blackthorn/build/Debug/Project-Blackthorn.map -u _printf_float --specs=nosys.specs -Wl,--start-group -lc -lm -lstdc++ -lsupc++ -Wl,--end-group -Wl,-z,max-page-size=8 -Wl,--print-memory-usage
-  LINK_LIBRARIES = lib/systick-ops-dd/libsystick-ops.a  lib/uart-sm-ops-dd/libserial-pc-ops.a  lib/dma-ops-dd/libdma-ops.a
+  LINK_LIBRARIES = lib/systick-ops-dd/libsystick-ops.a  lib/profiler-ops/libprofiler-ops.a  lib/uart-sm-ops-dd/libserial-pc-ops.a  lib/dma-uart2-sm-ops-dd/libdma-uart2-sm-ops.a
   OBJECT_DIR = CMakeFiles\Project-Blackthorn.dir
   POST_BUILD = cd .
   PRE_LINK = cd .
@@ -269,77 +269,147 @@ build lib/uart-sm-ops-dd/rebuild_cache: phony lib/uart-sm-ops-dd/CMakeFiles/rebu
 # =============================================================================
 
 # =============================================================================
-# Object build statements for STATIC_LIBRARY target dma-ops
+# Object build statements for STATIC_LIBRARY target dma-uart2-sm-ops
 
 
 #############################################
-# Order-only phony target for dma-ops
+# Order-only phony target for dma-uart2-sm-ops
 
-build cmake_object_order_depends_target_dma-ops: phony || .
+build cmake_object_order_depends_target_dma-uart2-sm-ops: phony || .
 
-build lib/dma-ops-dd/CMakeFiles/dma-ops.dir/dma-ops.c.obj: C_COMPILER__dma-ops_unscanned_Debug D$:/_Programming/Firmware/Project-Blackthorn/lib/dma-ops-dd/dma-ops.c || cmake_object_order_depends_target_dma-ops
+build lib/dma-uart2-sm-ops-dd/CMakeFiles/dma-uart2-sm-ops.dir/dma-uart2-sm-ops.c.obj: C_COMPILER__dma-uart2-sm-ops_unscanned_Debug D$:/_Programming/Firmware/Project-Blackthorn/lib/dma-uart2-sm-ops-dd/dma-uart2-sm-ops.c || cmake_object_order_depends_target_dma-uart2-sm-ops
   CONFIG = Debug
-  DEP_FILE = lib\dma-ops-dd\CMakeFiles\dma-ops.dir\dma-ops.c.obj.d
+  DEP_FILE = lib\dma-uart2-sm-ops-dd\CMakeFiles\dma-uart2-sm-ops.dir\dma-uart2-sm-ops.c.obj.d
   FLAGS = -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb
-  INCLUDES = -ID:/_Programming/Firmware/Project-Blackthorn/lib/dma-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/Inc
-  OBJECT_DIR = lib\dma-ops-dd\CMakeFiles\dma-ops.dir
-  OBJECT_FILE_DIR = lib\dma-ops-dd\CMakeFiles\dma-ops.dir
-  TARGET_SUPPORT_DIR = lib\dma-ops-dd\CMakeFiles\dma-ops.dir
+  INCLUDES = -ID:/_Programming/Firmware/Project-Blackthorn/lib/dma-uart2-sm-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/Inc
+  OBJECT_DIR = lib\dma-uart2-sm-ops-dd\CMakeFiles\dma-uart2-sm-ops.dir
+  OBJECT_FILE_DIR = lib\dma-uart2-sm-ops-dd\CMakeFiles\dma-uart2-sm-ops.dir
+  TARGET_SUPPORT_DIR = lib\dma-uart2-sm-ops-dd\CMakeFiles\dma-uart2-sm-ops.dir
 
 
 # =============================================================================
-# Link build statements for STATIC_LIBRARY target dma-ops
+# Link build statements for STATIC_LIBRARY target dma-uart2-sm-ops
 
 
 #############################################
-# Link the static library lib\dma-ops-dd\libdma-ops.a
+# Link the static library lib\dma-uart2-sm-ops-dd\libdma-uart2-sm-ops.a
 
-build lib/dma-ops-dd/libdma-ops.a: C_STATIC_LIBRARY_LINKER__dma-ops_Debug lib/dma-ops-dd/CMakeFiles/dma-ops.dir/dma-ops.c.obj
+build lib/dma-uart2-sm-ops-dd/libdma-uart2-sm-ops.a: C_STATIC_LIBRARY_LINKER__dma-uart2-sm-ops_Debug lib/dma-uart2-sm-ops-dd/CMakeFiles/dma-uart2-sm-ops.dir/dma-uart2-sm-ops.c.obj
   CONFIG = Debug
   LANGUAGE_COMPILE_FLAGS = -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment
-  OBJECT_DIR = lib\dma-ops-dd\CMakeFiles\dma-ops.dir
+  OBJECT_DIR = lib\dma-uart2-sm-ops-dd\CMakeFiles\dma-uart2-sm-ops.dir
   POST_BUILD = cd .
   PRE_LINK = cd .
-  TARGET_FILE = lib\dma-ops-dd\libdma-ops.a
-  TARGET_PDB = dma-ops.a.dbg
-  TARGET_SUPPORT_DIR = lib\dma-ops-dd\CMakeFiles\dma-ops.dir
+  TARGET_FILE = lib\dma-uart2-sm-ops-dd\libdma-uart2-sm-ops.a
+  TARGET_PDB = dma-uart2-sm-ops.a.dbg
+  TARGET_SUPPORT_DIR = lib\dma-uart2-sm-ops-dd\CMakeFiles\dma-uart2-sm-ops.dir
 
 
 #############################################
 # Utility command for edit_cache
 
-build lib/dma-ops-dd/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\_Programming\Firmware\Project-Blackthorn\build\Debug\lib\dma-ops-dd && C:\Users\jayan\AppData\Local\stm32cube\bundles\cmake\4.4.3+st.1\bin\cmake-gui.exe -SD:\_Programming\Firmware\Project-Blackthorn -BD:\_Programming\Firmware\Project-Blackthorn\build\Debug"
+build lib/dma-uart2-sm-ops-dd/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\_Programming\Firmware\Project-Blackthorn\build\Debug\lib\dma-uart2-sm-ops-dd && C:\Users\jayan\AppData\Local\stm32cube\bundles\cmake\4.4.3+st.1\bin\cmake-gui.exe -SD:\_Programming\Firmware\Project-Blackthorn -BD:\_Programming\Firmware\Project-Blackthorn\build\Debug"
   DESC = Running CMake cache editor...
   pool = console
   restat = 1
 
-build lib/dma-ops-dd/edit_cache: phony lib/dma-ops-dd/CMakeFiles/edit_cache.util
+build lib/dma-uart2-sm-ops-dd/edit_cache: phony lib/dma-uart2-sm-ops-dd/CMakeFiles/edit_cache.util
 
 
 #############################################
 # Utility command for rebuild_cache
 
-build lib/dma-ops-dd/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\_Programming\Firmware\Project-Blackthorn\build\Debug\lib\dma-ops-dd && C:\Users\jayan\AppData\Local\stm32cube\bundles\cmake\4.4.3+st.1\bin\cmake.exe --regenerate-during-build -SD:\_Programming\Firmware\Project-Blackthorn -BD:\_Programming\Firmware\Project-Blackthorn\build\Debug"
+build lib/dma-uart2-sm-ops-dd/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\_Programming\Firmware\Project-Blackthorn\build\Debug\lib\dma-uart2-sm-ops-dd && C:\Users\jayan\AppData\Local\stm32cube\bundles\cmake\4.4.3+st.1\bin\cmake.exe --regenerate-during-build -SD:\_Programming\Firmware\Project-Blackthorn -BD:\_Programming\Firmware\Project-Blackthorn\build\Debug"
   DESC = Running CMake to regenerate build system...
   pool = console
   restat = 1
 
-build lib/dma-ops-dd/rebuild_cache: phony lib/dma-ops-dd/CMakeFiles/rebuild_cache.util
+build lib/dma-uart2-sm-ops-dd/rebuild_cache: phony lib/dma-uart2-sm-ops-dd/CMakeFiles/rebuild_cache.util
+
+# =============================================================================
+# Write statements declared in CMakeLists.txt:
+# D:/_Programming/Firmware/Project-Blackthorn/CMakeLists.txt
+# =============================================================================
+
+# =============================================================================
+# Object build statements for STATIC_LIBRARY target profiler-ops
+
+
+#############################################
+# Order-only phony target for profiler-ops
+
+build cmake_object_order_depends_target_profiler-ops: phony || cmake_object_order_depends_target_dma-uart2-sm-ops cmake_object_order_depends_target_serial-pc-ops
+
+build lib/profiler-ops/CMakeFiles/profiler-ops.dir/profiler-ops.c.obj: C_COMPILER__profiler-ops_unscanned_Debug D$:/_Programming/Firmware/Project-Blackthorn/lib/profiler-ops/profiler-ops.c || cmake_object_order_depends_target_profiler-ops
+  CONFIG = Debug
+  DEFINES = -DFTAF_STAT_MAX_CNT=32
+  DEP_FILE = lib\profiler-ops\CMakeFiles\profiler-ops.dir\profiler-ops.c.obj.d
+  FLAGS = -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb
+  INCLUDES = -ID:/_Programming/Firmware/Project-Blackthorn/lib/profiler-ops -ID:/_Programming/Firmware/Project-Blackthorn/Inc -ID:/_Programming/Firmware/Project-Blackthorn/lib/uart-sm-ops-dd -ID:/_Programming/Firmware/Project-Blackthorn/lib/dma-uart2-sm-ops-dd
+  OBJECT_DIR = lib\profiler-ops\CMakeFiles\profiler-ops.dir
+  OBJECT_FILE_DIR = lib\profiler-ops\CMakeFiles\profiler-ops.dir
+  TARGET_SUPPORT_DIR = lib\profiler-ops\CMakeFiles\profiler-ops.dir
+
+
+# =============================================================================
+# Link build statements for STATIC_LIBRARY target profiler-ops
+
+
+#############################################
+# Link the static library lib\profiler-ops\libprofiler-ops.a
+
+build lib/profiler-ops/libprofiler-ops.a: C_STATIC_LIBRARY_LINKER__profiler-ops_Debug lib/profiler-ops/CMakeFiles/profiler-ops.dir/profiler-ops.c.obj || lib/dma-uart2-sm-ops-dd/libdma-uart2-sm-ops.a lib/uart-sm-ops-dd/libserial-pc-ops.a
+  CONFIG = Debug
+  LANGUAGE_COMPILE_FLAGS = -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment
+  OBJECT_DIR = lib\profiler-ops\CMakeFiles\profiler-ops.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_FILE = lib\profiler-ops\libprofiler-ops.a
+  TARGET_PDB = profiler-ops.a.dbg
+  TARGET_SUPPORT_DIR = lib\profiler-ops\CMakeFiles\profiler-ops.dir
+
+
+#############################################
+# Utility command for edit_cache
+
+build lib/profiler-ops/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\_Programming\Firmware\Project-Blackthorn\build\Debug\lib\profiler-ops && C:\Users\jayan\AppData\Local\stm32cube\bundles\cmake\4.4.3+st.1\bin\cmake-gui.exe -SD:\_Programming\Firmware\Project-Blackthorn -BD:\_Programming\Firmware\Project-Blackthorn\build\Debug"
+  DESC = Running CMake cache editor...
+  pool = console
+  restat = 1
+
+build lib/profiler-ops/edit_cache: phony lib/profiler-ops/CMakeFiles/edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build lib/profiler-ops/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\_Programming\Firmware\Project-Blackthorn\build\Debug\lib\profiler-ops && C:\Users\jayan\AppData\Local\stm32cube\bundles\cmake\4.4.3+st.1\bin\cmake.exe --regenerate-during-build -SD:\_Programming\Firmware\Project-Blackthorn -BD:\_Programming\Firmware\Project-Blackthorn\build\Debug"
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build lib/profiler-ops/rebuild_cache: phony lib/profiler-ops/CMakeFiles/rebuild_cache.util
 
 # =============================================================================
 # Target aliases.
 
 build Project-Blackthorn: phony Project-Blackthorn.elf
 
-build dma-ops: phony lib/dma-ops-dd/libdma-ops.a
+build dma-uart2-sm-ops: phony lib/dma-uart2-sm-ops-dd/libdma-uart2-sm-ops.a
 
-build libdma-ops.a: phony lib/dma-ops-dd/libdma-ops.a
+build libdma-uart2-sm-ops.a: phony lib/dma-uart2-sm-ops-dd/libdma-uart2-sm-ops.a
+
+build libprofiler-ops.a: phony lib/profiler-ops/libprofiler-ops.a
 
 build libserial-pc-ops.a: phony lib/uart-sm-ops-dd/libserial-pc-ops.a
 
 build libsystick-ops.a: phony lib/systick-ops-dd/libsystick-ops.a
+
+build profiler-ops: phony lib/profiler-ops/libprofiler-ops.a
 
 build serial-pc-ops: phony lib/uart-sm-ops-dd/libserial-pc-ops.a
 
@@ -353,14 +423,21 @@ build systick-ops: phony lib/systick-ops-dd/libsystick-ops.a
 #############################################
 # Folder: D:/_Programming/Firmware/Project-Blackthorn/build/Debug
 
-build all: phony Project-Blackthorn.elf lib/systick-ops-dd/all lib/uart-sm-ops-dd/all lib/dma-ops-dd/all
+build all: phony Project-Blackthorn.elf lib/systick-ops-dd/all lib/uart-sm-ops-dd/all lib/dma-uart2-sm-ops-dd/all lib/profiler-ops/all
 
 # =============================================================================
 
 #############################################
-# Folder: D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/dma-ops-dd
+# Folder: D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/dma-uart2-sm-ops-dd
 
-build lib/dma-ops-dd/all: phony lib/dma-ops-dd/libdma-ops.a
+build lib/dma-uart2-sm-ops-dd/all: phony lib/dma-uart2-sm-ops-dd/libdma-uart2-sm-ops.a
+
+# =============================================================================
+
+#############################################
+# Folder: D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/profiler-ops
+
+build lib/profiler-ops/all: phony lib/profiler-ops/libprofiler-ops.a
 
 # =============================================================================
 
@@ -383,14 +460,14 @@ build lib/uart-sm-ops-dd/all: phony lib/uart-sm-ops-dd/libserial-pc-ops.a
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja D$:/_Programming/Firmware/Project-Blackthorn/build/Debug/cmake_install.cmake D$:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/systick-ops-dd/cmake_install.cmake D$:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/uart-sm-ops-dd/cmake_install.cmake D$:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/dma-ops-dd/cmake_install.cmake: RERUN_CMAKE | C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeASMInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeCInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeCXXInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeCommonLanguageInclude.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeGenericSystem.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeInitializeConfigs.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeLanguageInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeSystemSpecificInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeSystemSpecificInitialize.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/GNU-ASM.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/GNU-C.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/GNU-CXX.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/GNU.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Internal/CMakeASMLinkerInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Internal/CMakeCLinkerInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/4.4.3/CMakeASMCompiler.cmake CMakeFiles/4.4.3/CMakeCCompiler.cmake CMakeFiles/4.4.3/CMakeCXXCompiler.cmake CMakeFiles/4.4.3/CMakeSystem.cmake D$:/_Programming/Firmware/Project-Blackthorn/CMakeLists.txt D$:/_Programming/Firmware/Project-Blackthorn/cmake/components.cmake D$:/_Programming/Firmware/Project-Blackthorn/cmake/files.cmake D$:/_Programming/Firmware/Project-Blackthorn/cmake/flags.cmake D$:/_Programming/Firmware/Project-Blackthorn/cmake/gcc-arm-none-eabi.cmake D$:/_Programming/Firmware/Project-Blackthorn/cmake/target.cmake D$:/_Programming/Firmware/Project-Blackthorn/lib/dma-ops-dd/CMakeLists.txt D$:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd/CMakeLists.txt D$:/_Programming/Firmware/Project-Blackthorn/lib/uart-sm-ops-dd/CMakeLists.txt D$:/_Programming/Firmware/Project-Blackthorn/stm32f401xe_flash.ld
+build build.ninja D$:/_Programming/Firmware/Project-Blackthorn/build/Debug/cmake_install.cmake D$:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/systick-ops-dd/cmake_install.cmake D$:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/uart-sm-ops-dd/cmake_install.cmake D$:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/dma-uart2-sm-ops-dd/cmake_install.cmake D$:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/profiler-ops/cmake_install.cmake: RERUN_CMAKE | C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeASMInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeCInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeCXXInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeCommonLanguageInclude.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeGenericSystem.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeInitializeConfigs.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeLanguageInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeSystemSpecificInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeSystemSpecificInitialize.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/GNU-ASM.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/GNU-C.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/GNU-CXX.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/GNU.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Internal/CMakeASMLinkerInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Internal/CMakeCLinkerInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/4.4.3/CMakeASMCompiler.cmake CMakeFiles/4.4.3/CMakeCCompiler.cmake CMakeFiles/4.4.3/CMakeCXXCompiler.cmake CMakeFiles/4.4.3/CMakeSystem.cmake D$:/_Programming/Firmware/Project-Blackthorn/CMakeLists.txt D$:/_Programming/Firmware/Project-Blackthorn/cmake/components.cmake D$:/_Programming/Firmware/Project-Blackthorn/cmake/files.cmake D$:/_Programming/Firmware/Project-Blackthorn/cmake/flags.cmake D$:/_Programming/Firmware/Project-Blackthorn/cmake/gcc-arm-none-eabi.cmake D$:/_Programming/Firmware/Project-Blackthorn/cmake/target.cmake D$:/_Programming/Firmware/Project-Blackthorn/lib/dma-uart2-sm-ops-dd/CMakeLists.txt D$:/_Programming/Firmware/Project-Blackthorn/lib/profiler-ops/CMakeLists.txt D$:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd/CMakeLists.txt D$:/_Programming/Firmware/Project-Blackthorn/lib/uart-sm-ops-dd/CMakeLists.txt D$:/_Programming/Firmware/Project-Blackthorn/stm32f401xe_flash.ld
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeASMInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeCInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeCXXInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeCommonLanguageInclude.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeGenericSystem.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeInitializeConfigs.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeLanguageInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeSystemSpecificInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeSystemSpecificInitialize.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/GNU-ASM.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/GNU-C.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/GNU-CXX.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/GNU.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Internal/CMakeASMLinkerInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Internal/CMakeCLinkerInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/4.4.3/CMakeASMCompiler.cmake CMakeFiles/4.4.3/CMakeCCompiler.cmake CMakeFiles/4.4.3/CMakeCXXCompiler.cmake CMakeFiles/4.4.3/CMakeSystem.cmake D$:/_Programming/Firmware/Project-Blackthorn/CMakeLists.txt D$:/_Programming/Firmware/Project-Blackthorn/cmake/components.cmake D$:/_Programming/Firmware/Project-Blackthorn/cmake/files.cmake D$:/_Programming/Firmware/Project-Blackthorn/cmake/flags.cmake D$:/_Programming/Firmware/Project-Blackthorn/cmake/gcc-arm-none-eabi.cmake D$:/_Programming/Firmware/Project-Blackthorn/cmake/target.cmake D$:/_Programming/Firmware/Project-Blackthorn/lib/dma-ops-dd/CMakeLists.txt D$:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd/CMakeLists.txt D$:/_Programming/Firmware/Project-Blackthorn/lib/uart-sm-ops-dd/CMakeLists.txt D$:/_Programming/Firmware/Project-Blackthorn/stm32f401xe_flash.ld: phony
+build C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeASMInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeCInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeCXXInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeCommonLanguageInclude.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeGenericSystem.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeInitializeConfigs.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeLanguageInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeSystemSpecificInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/CMakeSystemSpecificInitialize.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/GNU-ASM.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/GNU-C.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/GNU-CXX.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Compiler/GNU.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Internal/CMakeASMLinkerInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Internal/CMakeCLinkerInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Users/jayan/AppData/Local/stm32cube/bundles/cmake/4.4.3+st.1/share/cmake-4.4/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/4.4.3/CMakeASMCompiler.cmake CMakeFiles/4.4.3/CMakeCCompiler.cmake CMakeFiles/4.4.3/CMakeCXXCompiler.cmake CMakeFiles/4.4.3/CMakeSystem.cmake D$:/_Programming/Firmware/Project-Blackthorn/CMakeLists.txt D$:/_Programming/Firmware/Project-Blackthorn/cmake/components.cmake D$:/_Programming/Firmware/Project-Blackthorn/cmake/files.cmake D$:/_Programming/Firmware/Project-Blackthorn/cmake/flags.cmake D$:/_Programming/Firmware/Project-Blackthorn/cmake/gcc-arm-none-eabi.cmake D$:/_Programming/Firmware/Project-Blackthorn/cmake/target.cmake D$:/_Programming/Firmware/Project-Blackthorn/lib/dma-uart2-sm-ops-dd/CMakeLists.txt D$:/_Programming/Firmware/Project-Blackthorn/lib/profiler-ops/CMakeLists.txt D$:/_Programming/Firmware/Project-Blackthorn/lib/systick-ops-dd/CMakeLists.txt D$:/_Programming/Firmware/Project-Blackthorn/lib/uart-sm-ops-dd/CMakeLists.txt D$:/_Programming/Firmware/Project-Blackthorn/stm32f401xe_flash.ld: phony
 
 
 #############################################

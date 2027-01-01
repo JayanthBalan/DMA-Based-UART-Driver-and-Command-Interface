@@ -175,7 +175,10 @@
 			"path" : "lib/uart-sm-ops-dd/CMakeLists.txt"
 		},
 		{
-			"path" : "lib/dma-ops-dd/CMakeLists.txt"
+			"path" : "lib/dma-uart2-sm-ops-dd/CMakeLists.txt"
+		},
+		{
+			"path" : "lib/profiler-ops/CMakeLists.txt"
 		}
 	],
 	"kind" : "cmakeFiles",

@@ -7,6 +7,9 @@ D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/systick-ops-dd/CMake
 D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/uart-sm-ops-dd/CMakeFiles/serial-pc-ops.dir
 D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/uart-sm-ops-dd/CMakeFiles/edit_cache.dir
 D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/uart-sm-ops-dd/CMakeFiles/rebuild_cache.dir
-D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/dma-ops-dd/CMakeFiles/dma-ops.dir
-D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/dma-ops-dd/CMakeFiles/edit_cache.dir
-D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/dma-ops-dd/CMakeFiles/rebuild_cache.dir
+D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/dma-uart2-sm-ops-dd/CMakeFiles/dma-uart2-sm-ops.dir
+D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/dma-uart2-sm-ops-dd/CMakeFiles/edit_cache.dir
+D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/dma-uart2-sm-ops-dd/CMakeFiles/rebuild_cache.dir
+D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/profiler-ops/CMakeFiles/profiler-ops.dir
+D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/profiler-ops/CMakeFiles/edit_cache.dir
+D:/_Programming/Firmware/Project-Blackthorn/build/Debug/lib/profiler-ops/CMakeFiles/rebuild_cache.dir
