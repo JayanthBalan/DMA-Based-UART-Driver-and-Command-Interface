@@ -25,5 +25,7 @@ uint8_t __attribute__((no_instrument_function)) uart2_get_8b_nonblock(uint8_t *s
 void __attribute__((no_instrument_function)) uart2_put_8b(uint8_t byte);
 uint32_t __attribute__((no_instrument_function)) uart2_read(void *data, uint32_t len);
 uint32_t __attribute__((no_instrument_function)) uart2_write(const void *data, uint32_t len);
+void __attribute__((no_instrument_function)) uart2_wait_rx(void);
+void __attribute__((no_instrument_function)) uart2_wait_tx(void);
 
 #endif

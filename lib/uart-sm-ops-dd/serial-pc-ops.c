@@ -25,8 +25,20 @@ uint32_t uart2_write(const void *data, uint32_t len) {
     return written;
 }
 
-void uart2_put_8b(uint8_t byte) {
+void uart2_wait_tx(void) {
     while((USART2->SR & MASK_USART2_SR_TXE) == 0U);
+    
+    return;
+}
+
+void uart2_wait_rx(void) {
+    while((USART2->SR & MASK_USART2_SR_RXNE) == 0U);
+
+    return;
+}
+
+void uart2_put_8b(uint8_t byte) {
+    uart2_wait_tx();
     USART2->DR = byte;
     return;
 }
@@ -41,7 +53,7 @@ uint8_t uart2_get_8b_nonblock(uint8_t *status) {
 }
 
 uint8_t uart2_get_8b(void) {
-    while((USART2->SR & MASK_USART2_SR_RXNE) == 0U);
+    uart2_wait_rx();
     return (uint8_t)(USART2->DR);
 }
 
