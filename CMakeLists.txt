@@ -66,6 +66,7 @@ target_compile_definitions(profiler-ops PRIVATE
 # Linker options
 target_link_options(${PROJECT_NAME} PRIVATE 
   # User defined linker options
+  -finstrument-functions
 )
 
 # Add additional linker search directories

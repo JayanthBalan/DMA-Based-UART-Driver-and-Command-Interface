@@ -14,8 +14,6 @@
 #define FTAF_NO_TRANSFER_METRICS 0U
 
 #define STRINGIFY(name) #name
-#define FTAF_START(func, idx) ftaf_start(STRINGIFY(func), idx)
-#define FTAF_STOP(idx, tm) ftaf_stop(idx, tm)
 
 typedef struct _ftaf_metrics {
     uint64_t iet_total_cycles;
@@ -45,13 +43,11 @@ typedef struct _ftaf_stats {
     uint32_t child_proc_cycles;
     uint8_t child_proc_cnt;
     uint8_t parent_proc_idx;
-
-    uint8_t is_active;
 } ftaf_stats_t;
 
-
-void ftaf_start(const char *proc_name, uint8_t idx);
-void ftaf_stop(uint8_t idx, uint8_t met);
+void ftaf_start(const char *proc_name);
+void ftaf_stop(void);
 void ftaf_transfer_all_metrics(void);
+void ftaf_init(uint8_t transfer_mode);
 
 #endif
