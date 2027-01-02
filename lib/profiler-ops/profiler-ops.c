@@ -79,12 +79,20 @@ void __attribute__((no_instrument_function)) ftaf_start(uint32_t func_addr) {
     return;
 }
 
-void __attribute__((no_instrument_function)) ftaf_stop(uint8_t idx, uint8_t met) {
+void __attribute__((no_instrument_function)) ftaf_stop(void) {
 
 }
 
 static void __attribute__((no_instrument_function)) parent_child_relations_start(int8_t target) {
+    if(is_active_procs_stack_top < 0) {
+        stats[target].parent_proc_idx = -1;
+        return;
+    }
     
+    int8_t parent = peek_active_proc();
+    stats[target].parent_proc_idx = parent;
+
+    stats[parent].child_proc_cnt++;
 
     return;
 }

@@ -40,7 +40,7 @@ typedef struct _ftaf_stats {
 
     uint32_t child_proc_cycles;
     uint8_t child_proc_cnt;
-    uint8_t parent_proc_idx;
+    int8_t parent_proc_idx;
 } ftaf_stats_t;
 
 void __attribute__((no_instrument_function)) ftaf_start(uint32_t func_addr);
