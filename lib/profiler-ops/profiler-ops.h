@@ -5,15 +5,13 @@
 #include <stdint.h>
 #include "stm32f4xx.h"
 
-#define DEFAULT_FTAF_STAT_MAX_CNT 128U
+#define DEFAULT_FTAF_STAT_MAX_CNT 127U
 #ifndef FTAF_STAT_MAX_CNT
 #define FTAF_STAT_MAX_CNT DEFAULT_FTAF_STAT_MAX_CNT
 #endif
 
 #define FTAF_TRANSFER_METRICS 1U
 #define FTAF_NO_TRANSFER_METRICS 0U
-
-#define STRINGIFY(name) #name
 
 typedef struct _ftaf_metrics {
     uint64_t iet_total_cycles;
@@ -32,7 +30,7 @@ typedef struct _ftaf_metrics {
 
     uint32_t calls;
 
-    const char *name;
+    uint32_t func_addr;
 } ftaf_metrics_t;
 
 typedef struct _ftaf_stats {
@@ -45,7 +43,7 @@ typedef struct _ftaf_stats {
     uint8_t parent_proc_idx;
 } ftaf_stats_t;
 
-void __attribute__((no_instrument_function)) ftaf_start(const char *proc_name);
+void __attribute__((no_instrument_function)) ftaf_start(uint32_t func_addr);
 void __attribute__((no_instrument_function)) ftaf_stop(void);
 void __attribute__((no_instrument_function)) ftaf_transfer_all_metrics(void);
 void __attribute__((no_instrument_function)) ftaf_init(uint8_t transfer_mode);
