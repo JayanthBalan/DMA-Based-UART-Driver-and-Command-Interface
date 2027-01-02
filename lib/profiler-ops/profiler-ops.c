@@ -17,10 +17,18 @@ static int8_t current_proc_idx;
 static uint8_t op_mode;
 
 static void __attribute__((no_instrument_function)) ftaf_transfer_metrics_inst(ftaf_metrics_t *met);
+
 static inline uint8_t __attribute__((no_instrument_function)) hash_modulo(uint32_t func_addr);
 static int8_t __attribute__((no_instrument_function)) hashing_oa_lp(uint32_t func_addr);
+
 static void __attribute__((no_instrument_function)) dwt_init(void);
 static void __attribute__((no_instrument_function)) dwt_deinit(void);
+
+static void __attribute__((no_instrument_function)) parent_child_relations_start(int8_t target);
+
+static inline void __attribute__((no_instrument_function)) push_active_proc(int8_t id);
+static inline int8_t __attribute__((no_instrument_function)) pop_active_proc(void);
+static inline int8_t __attribute__((no_instrument_function)) peek_active_proc(void);
 
 void __attribute__((no_instrument_function)) ftaf_init(uint8_t transfer_mode) {
     memset((void*)is_active_procs_stack, -1, FTAF_STAT_MAX_CNT*sizeof(int8_t));
@@ -54,13 +62,17 @@ void __attribute__((no_instrument_function)) ftaf_start(uint32_t func_addr) {
     int8_t idx = hashing_oa_lp(func_addr);
     if(idx == -1) {
         dma_uart2_sm_transfer_norm_m2p((void*)FTAF_PROFILER_FULL_MSG, (sizeof(FTAF_PROFILER_FULL_MSG) - 1U));
-        return;
+        uart2_wait_tx();
+        exit(1);
     }
 
     stats[idx].metrics.func_addr = func_addr;
     stats[idx].metrics.calls++;
 
     parent_child_relations_start(idx);
+
+    push_active_proc(idx);
+    current_proc_idx = idx;
 
     stats[idx].start_cycle = DWT->CYCCNT;
 
@@ -69,6 +81,26 @@ void __attribute__((no_instrument_function)) ftaf_start(uint32_t func_addr) {
 
 void __attribute__((no_instrument_function)) ftaf_stop(uint8_t idx, uint8_t met) {
 
+}
+
+static void __attribute__((no_instrument_function)) parent_child_relations_start(int8_t target) {
+    
+
+    return;
+}
+
+static inline void __attribute__((no_instrument_function)) push_active_proc(int8_t id) {
+    is_active_procs_stack[++is_active_procs_stack_top] = id;
+
+    return;
+}
+
+static inline int8_t __attribute__((no_instrument_function)) pop_active_proc(void) {
+    return is_active_procs_stack[is_active_procs_stack_top--];
+}
+
+static inline int8_t __attribute__((no_instrument_function)) peek_active_proc(void) {
+    return is_active_procs_stack[is_active_procs_stack_top];
 }
 
 static int8_t __attribute__((no_instrument_function)) hashing_oa_lp(uint32_t func_addr) {
