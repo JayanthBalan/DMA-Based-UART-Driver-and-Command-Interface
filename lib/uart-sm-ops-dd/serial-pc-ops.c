@@ -1,7 +1,7 @@
 
 #include "sserial-pc-ops.h"
 
-static inline uint16_t uart2_baudrate(uint32_t clk, uint32_t baud);
+static inline uint16_t __attribute__((no_instrument_function)) uart2_baudrate(uint32_t clk, uint32_t baud);
 
 uint32_t uart2_read(void *data, uint32_t len) {
     uint32_t read = 0U;
@@ -66,6 +66,6 @@ void uart2_deinit(void) {
     return;
 }
 
-static inline uint16_t uart2_baudrate(uint32_t clk, uint32_t baud) {
+static inline uint16_t __attribute__((no_instrument_function)) uart2_baudrate(uint32_t clk, uint32_t baud) {
     return ((clk + (baud/2U))/baud);
 }

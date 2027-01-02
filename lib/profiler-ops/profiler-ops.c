@@ -12,6 +12,8 @@ static uint8_t stats_cnt = 0U;
 int8_t is_active_procs[FTAF_STAT_MAX_CNT];
 int8_t current_proc_idx;
 
+uint8_t op_mode;
+
 static void __attribute__((no_instrument_function)) ftaf_transfer_metrics_inst(ftaf_metrics_t *met);
 
 void __attribute__((no_instrument_function)) ftaf_init(uint8_t transfer_mode) {
@@ -20,10 +22,12 @@ void __attribute__((no_instrument_function)) ftaf_init(uint8_t transfer_mode) {
     uart2_init(115200UL);
     dma_uart2_sm_transfer_norm_m2p((void*)FTAF_INIT_MSG, 22U);
 
+    op_mode = transfer_mode;
+
     return;
 }
 
-void __attribute__((no_instrument_function)) ftaf_deinit(uint8_t transfer_mode) {
+void __attribute__((no_instrument_function)) ftaf_deinit(void) {
     memset((void*)is_active_procs, -1, FTAF_STAT_MAX_CNT*sizeof(int8_t));
     current_proc_idx = -1;
     uart2_deinit();

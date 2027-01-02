@@ -45,9 +45,10 @@ typedef struct _ftaf_stats {
     uint8_t parent_proc_idx;
 } ftaf_stats_t;
 
-void ftaf_start(const char *proc_name);
-void ftaf_stop(void);
-void ftaf_transfer_all_metrics(void);
-void ftaf_init(uint8_t transfer_mode);
+void __attribute__((no_instrument_function)) ftaf_start(const char *proc_name);
+void __attribute__((no_instrument_function)) ftaf_stop(void);
+void __attribute__((no_instrument_function)) ftaf_transfer_all_metrics(void);
+void __attribute__((no_instrument_function)) ftaf_init(uint8_t transfer_mode);
+void __attribute__((no_instrument_function)) ftaf_deinit(void);
 
 #endif

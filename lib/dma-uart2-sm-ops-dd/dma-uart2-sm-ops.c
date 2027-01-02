@@ -9,7 +9,7 @@
 #define UART2_TX_STREAM DMA1_Stream6
 #define UART2_TX_CHANNEL 4U
 
-static inline uint8_t uart2_is_busy(void);
+static inline uint8_t __attribute__((no_instrument_function)) uart2_is_busy(void);
 
 void dma_uart2_sm_abort_transfer(void) {
     UART2_TX_STREAM->CR &= ~DMA_SxCR_EN;
@@ -41,6 +41,6 @@ uint8_t dma_uart2_sm_transfer_norm_m2p(void *mem_addr, uint32_t size) {
     return PASS;
 }
 
-static inline uint8_t uart2_is_busy(void) {
+static inline uint8_t __attribute__((no_instrument_function)) uart2_is_busy(void) {
     return ((uint8_t)(UART2_TX_STREAM->CR & DMA_SxCR_EN));
 }
