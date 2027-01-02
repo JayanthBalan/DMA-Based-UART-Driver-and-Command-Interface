@@ -51,7 +51,7 @@ typedef struct _ftaf_stats {
 
 
 void ftaf_start(const char *proc_name, uint8_t idx);
-void ftaf_stop(uint8_t idx, uint8_t transfer_metrics);
+void ftaf_stop(uint8_t idx, uint8_t met);
 void ftaf_transfer_all_metrics(void);
 
 #endif
